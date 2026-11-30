@@ -10,6 +10,5 @@ public class Days88 {
         Scanner in = new Scanner(System.in);
         int a = kali(in.nextInt(), in.nextInt());
         System.out.print(a);
-      
     }
 }
