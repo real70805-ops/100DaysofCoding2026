@@ -3,7 +3,7 @@ public class App {
         tambah(5, 2);
     }
     static void tambah(int a, int b) {
-        a += b; 
-        System.out.print(a);
+        int c = a + b; 
+        System.out.print(c);
     }
 }
